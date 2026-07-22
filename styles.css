@@ -1,0 +1,79 @@
+/* Centers the entire layout on the phone screen */
+body .neuton-extralight {
+  font-family: "Neuton", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+        background-color: #000000; /* Light grey backdrop to make the poster pop */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Stack the poster and text cleanly */
+.poster-container {
+    max-width: 350px; /* Perfect width for mobile screens */
+    width: 100%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15); /* Adds a deep shadow under the poster */
+    border-radius: 20px;
+    overflow: hidden; /* Keeps the image corners rounded */
+}
+
+/* Style the image to look like a true poster */
+.poster-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Style the white card directly underneath the poster */
+.card {
+    background: black;
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    color: #CCF;
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+p {
+    color: #CCF;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.preview-btn {
+    background-color: #000000;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 100%; /* Makes the button fill the width of the card */
+}
+
+.preview-btn:active {
+    background-color: #E6E6FA;
+}
+/* Makes the link element behave smoothly */
+.poster-link {
+    display: block;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+/* Gives a satisfying visual shrink effect when tapped on a phone */
+.poster-link:active {
+    transform: scale(0.97);
+}
